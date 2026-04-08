@@ -1,0 +1,10 @@
+C:\Users\belin\OneDrive\Documentos\ITEC\1-Parcial\Programacion\Datagridview\Datagridview\bin\Debug\Datagridview.exe.config
+C:\Users\belin\OneDrive\Documentos\ITEC\1-Parcial\Programacion\Datagridview\Datagridview\bin\Debug\Datagridview.exe
+C:\Users\belin\OneDrive\Documentos\ITEC\1-Parcial\Programacion\Datagridview\Datagridview\bin\Debug\Datagridview.pdb
+C:\Users\belin\OneDrive\Documentos\ITEC\1-Parcial\Programacion\Datagridview\Datagridview\obj\Debug\Datagridview.csproj.AssemblyReference.cache
+C:\Users\belin\OneDrive\Documentos\ITEC\1-Parcial\Programacion\Datagridview\Datagridview\obj\Debug\Datagridview.Form1.resources
+C:\Users\belin\OneDrive\Documentos\ITEC\1-Parcial\Programacion\Datagridview\Datagridview\obj\Debug\Datagridview.Properties.Resources.resources
+C:\Users\belin\OneDrive\Documentos\ITEC\1-Parcial\Programacion\Datagridview\Datagridview\obj\Debug\Datagridview.csproj.GenerateResource.cache
+C:\Users\belin\OneDrive\Documentos\ITEC\1-Parcial\Programacion\Datagridview\Datagridview\obj\Debug\Datagridview.csproj.CoreCompileInputs.cache
+C:\Users\belin\OneDrive\Documentos\ITEC\1-Parcial\Programacion\Datagridview\Datagridview\obj\Debug\Datagridview.exe
+C:\Users\belin\OneDrive\Documentos\ITEC\1-Parcial\Programacion\Datagridview\Datagridview\obj\Debug\Datagridview.pdb
